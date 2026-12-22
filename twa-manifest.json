@@ -1,0 +1,20 @@
+{
+  "packageId": "com.monk.survival",
+  "host": "dinoking782.github.io",
+  "name": "Monk Survival",
+  "launcherName": "Monk Survival",
+  "startUrl": "/Monk-Survival/",
+  "themeColor": "#000000",
+  "navigationColor": "#000000",
+  "backgroundColor": "#000000",
+  "enableNotifications": false,
+  "orientation": "landscape",
+  "display": "standalone",
+  "fallbackType": "customtabs",
+  "appVersionName": "1.0",
+  "appVersionCode": 1,
+  "signingKey": {
+    "path": "android.keystore",
+    "alias": "monk"
+  }
+}
